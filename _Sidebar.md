@@ -1,2 +1,5 @@
 ## CPP-for-Beginners
 > This repo is my old & rich repo, where I learned competitive kinds of stuff.
+
+## HWI Round 2 
+[HWI Question Links IDEAS](https://github.com/sounishnath003/practice-180D-strategy/wiki/HackwithInfy-Interview-Questions)
