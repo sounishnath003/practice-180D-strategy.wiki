@@ -1,4 +1,4 @@
-# #Technical Question
+# #Technical Question (Focus Mode)
 1. software lifecycle
 2. BlackBox - Whitebox - grey-box testing
 3. pascals triangle
@@ -20,13 +20,13 @@
 19. oops in realtime example
 20. cloud computing
 
-# # DSA basis
+# # DSA BASIS
 1. LinkedList reverse ~> (single + doubly)
 2. LinkedList union + sort
 3. BFS, DFS, connected graphs.
 4. binary tree, binary search tree + their differences
 
-# # HR
+# # HR (Common Question)
 1. why to join Infosys
 2. CEO + founder + when
 3. what about our questions
