@@ -1,5 +1,5 @@
 # #Technical Question (Focus Mode)
-## software Lifecycle
+## Software Lifecycle
 > 1. Planning
 >  2. Analysis
 >  3. Designing
