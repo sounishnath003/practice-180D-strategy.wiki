@@ -13,7 +13,7 @@
 >  * Whitebox - A guy who knows, and testing the specific components, functions, and working correctly or not.
 >  * GrayBox - 50% white + 50% black
  
-3. pascals triangle
+## Pascals Triangle (n = n * (row - col)/(col + 1))
 > C++ Code 
 >`// Pascal's Triangle
 #include <iostream>
