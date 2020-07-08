@@ -14,6 +14,26 @@
 >  * GrayBox - 50% white + 50% black
  
 3. pascals triangle
+> C++ Code 
+>`// Pascal's Triangle
+#include <iostream>
+using namespace std ;
+int main() {
+  int no;
+  cout << "enter row:\t" ;
+  cin >> no ;
+  for(int row = 0 ; row <= no; row++) {
+    for(int space = 0; space < (no - row); space++){
+      cout << " " ;
+    }
+    int n = 1 ;
+    for(int col = 0; col <= row; col++) {
+      cout << n << " " ;
+      n = n * (row - col) / (col + 1) ;
+    }
+    cout << "\n" ;
+  }
+}`
 4. thread lifecycle
 5. JDBC?
 ## What Is Software Engineering? SDLC Model
