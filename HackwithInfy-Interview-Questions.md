@@ -1,17 +1,17 @@
 # #Technical Question (Focus Mode)
 ## software Lifecycle
 > 1. Planning
-  2. Analysis
-  3. Designing
-  4. Implementation
-  5. Testing
-  6. Deployment
-  7. Maintenance
+>  2. Analysis
+>  3. Designing
+>  4. Implementation
+>  5. Testing
+>  6. Deployment
+>  7. Maintenance
 
 ## BlackBox - Whitebox - Grey-box Testing
 > * Blackbox - A guy who knows nothing about the project, more like brute force.
-  * Whitebox - A guy who knows, and testing the specific components, functions, and working correctly or not.
-  * GrayBox - 50% white + 50% black
+>  * Whitebox - A guy who knows, and testing the specific components, functions, and working correctly or not.
+>  * GrayBox - 50% white + 50% black
  
 3. pascals triangle
 4. thread lifecycle
