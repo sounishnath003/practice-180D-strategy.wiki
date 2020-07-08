@@ -4,7 +4,7 @@
 3. pascals triangle
 4. thread lifecycle
 5. JDBC?
-## what is software engineering? SDLC
+## What Is Software Engineering? SDLC Model
 > Software engineering is the systematic application of engineering approaches to the development of software. are a detailed study of engineering to the design, development, maintenance of software. Introduced to address the issue of low-quality software projects.
 
 7. overloading - overridden
