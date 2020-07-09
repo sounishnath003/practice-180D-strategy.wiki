@@ -34,7 +34,19 @@ int main() {
     cout << "\n" ;
   }
 }`
-4. thread lifecycle
+## Thread Life-cycle
+> A thread is a lightweight sub-process, the smallest unit of processing. Multiprocessing and multithreading, both are used to achieve multitasking.
+> # Type of Thread to create Java
+      > Threads can be created by using two mechanisms :
+           > 1. Extending the Thread class
+           > 2. Implementing the Runnable Interface
+      > Stages of Threading
+           > 1. New
+           > 2. Runnable
+           > 3. Blocked
+           > 4. Waiting
+           > 5. Terminated
+           
 5. JDBC?
 ## What Is Software Engineering? SDLC Model
 > Software engineering is the systematic application of engineering approaches to the development of software. are a detailed study of engineering to the design, development, maintenance of software. Introduced to address the issue of low-quality software projects.
