@@ -15,7 +15,8 @@
  
 ## Pascals Triangle (n = n * (row - col)/(col + 1))
 > C++ Code 
->`// Pascal's Triangle
+
+> `// Pascal's Triangle
 #include <iostream>
 using namespace std ;
 int main() {
@@ -36,16 +37,16 @@ int main() {
 }`
 ## Thread Life-cycle
 > A thread is a lightweight sub-process, the smallest unit of processing. Multiprocessing and multithreading, both are used to achieve multitasking.
-> # Type of Thread to create Java
-      > Threads can be created by using two mechanisms :
-           > 1. Extending the Thread class
-           > 2. Implementing the Runnable Interface
-      > Stages of Threading
-           > 1. New
-           > 2. Runnable
-           > 3. Blocked
-           > 4. Waiting
-           > 5. Terminated
+> ### Type of Thread to create Java
+      Threads can be created by using two mechanisms :
+          1. Extending the Thread class
+          2. Implementing the Runnable Interface
+      Stages of Threading
+          1. New
+          2. Runnable
+          3. Blocked
+          4. Waiting
+          5. Terminated
            
 5. JDBC?
 ## What Is Software Engineering? SDLC Model
