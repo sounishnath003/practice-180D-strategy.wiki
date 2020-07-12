@@ -75,5 +75,6 @@ int main() {
 
 # # HR (Common Question)
 1. why to join Infosys
-2. CEO + founder + when
+## CEO + Founder + When
+> 	N.R Nagavara Ramarao Narayana Murthy + [ N.R. Narayana Murthy, Nandan Nilekani, S. Gopalakrishnan ] + 7 July 1981, 40 years ago
 3. what about our questions
